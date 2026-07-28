@@ -6,7 +6,7 @@ import CTABanner from '../sections/CTABanner'
 
 const AcademicsPage = () => {
   return (
-    <>
+    <main className="min-h-screen">
       <PageHeader
         title="Academic Excellence"
         subtitle="Exploring our CBSE curriculum pathways, STREAM education, and student development programs."
@@ -15,7 +15,7 @@ const AcademicsPage = () => {
       <Academics />
       <Facilities />
       <CTABanner />
-    </>
+    </main>
   )
 }
 
