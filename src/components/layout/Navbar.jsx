@@ -40,7 +40,7 @@ const Navbar = () => {
             
             <Link to="/" className="flex items-center gap-3 group">
               <img 
-                src="/images/logo.png" 
+                src="/images/brand/logo.png" 
                 alt="Excellence International School Logo" 
                 className="h-14 w-auto object-contain drop-shadow-sm group-hover:scale-105 transition-transform" 
               />

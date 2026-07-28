@@ -94,7 +94,7 @@ const WhyChooseUs = () => {
                   
                   <div className="relative z-10 p-6 bg-white/95 backdrop-blur-md rounded-2xl border border-gold-200/80 shadow-2xl flex flex-col items-center max-w-[230px]">
                     <img 
-                      src="/images/logo.png" 
+                      src="/images/brand/logo.png" 
                       alt="Excellence International School Logo" 
                       className="h-20 w-auto object-contain mb-3 drop-shadow-md" 
                     />

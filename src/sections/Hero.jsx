@@ -5,11 +5,11 @@ import AnimationWrapper from '../components/common/AnimationWrapper'
 
 const Hero = () => {
   const banners = [
-    { id: 1, src: '/images/banner1.jpg', alt: 'Admissions Open 2026-2027 Playgroup to Class VIII' },
-    { id: 2, src: '/images/banner2.png', alt: 'Unleash Your Child Potential' },
-    { id: 3, src: '/images/banner3.png', alt: 'Excellence International School - A Happy Place' },
-    { id: 4, src: '/images/banner4.jpg', alt: 'We Build Creative, Confident Leaders' },
-    { id: 5, src: '/images/banner5.png', alt: 'Nurturing Environment Nursery to Class XII' },
+    { id: 1, src: '/images/banners/banner1.jpg', alt: 'Admissions Open 2026-2027 Playgroup to Class VIII' },
+    { id: 2, src: '/images/banners/banner2.png', alt: 'Unleash Your Child Potential' },
+    { id: 3, src: '/images/banners/banner3.png', alt: 'Excellence International School - A Happy Place' },
+    { id: 4, src: '/images/banners/banner4.jpg', alt: 'We Build Creative, Confident Leaders' },
+    { id: 5, src: '/images/banners/banner5.png', alt: 'Nurturing Environment Nursery to Class XII' },
   ]
 
   const [[page, direction], setPage] = useState([0, 1])
