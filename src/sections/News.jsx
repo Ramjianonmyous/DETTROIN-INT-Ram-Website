@@ -63,7 +63,6 @@ const News = () => {
     <section className="py-24 sm:py-32 bg-white relative overflow-hidden border-b border-gray-100" id="news">
       <div className="max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
         
-        {/* Section Header */}
         <AnimationWrapper>
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-16 pb-6 border-b border-gray-200">
             <div>
@@ -84,13 +83,10 @@ const News = () => {
           </div>
         </AnimationWrapper>
 
-        {/* Editorial Grid matching reference image */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
           
-          {/* LEFT / MAIN CONTENT AREA (8 cols) */}
           <div className="lg:col-span-8 space-y-12">
             
-            {/* Top Featured Hero Story */}
             <AnimationWrapper animation="fadeInUp">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pb-12 border-b border-gray-200 group">
                 <div className="lg:col-span-6 rounded-3xl overflow-hidden shadow-xl border border-gray-100 bg-gray-900 aspect-[1.5/1]">
@@ -101,7 +97,6 @@ const News = () => {
                   />
                 </div>
                 <div className="lg:col-span-6 space-y-4">
-                  {/* Badges */}
                   <div className="flex items-center gap-2">
                     <span className="px-3 py-1 bg-gold-300 text-gray-900 text-xs font-bold rounded-md shadow-sm">
                       {featuredStory.category}
@@ -111,12 +106,10 @@ const News = () => {
                     </span>
                   </div>
 
-                  {/* Title */}
                   <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-gray-900 leading-tight group-hover:text-gold-700 transition-colors cursor-pointer">
                     <Link to={featuredStory.link}>{featuredStory.title}</Link>
                   </h3>
 
-                  {/* Excerpt */}
                   <p className="text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
                     {featuredStory.excerpt}
                   </p>
@@ -124,7 +117,6 @@ const News = () => {
               </div>
             </AnimationWrapper>
 
-            {/* Bottom Row (2 Medium Story Cards side-by-side) */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {mediumStories.map((story, idx) => (
                 <AnimationWrapper key={idx} animation="fadeInUp" delay={idx * 0.1}>
@@ -136,7 +128,6 @@ const News = () => {
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                       />
                     </div>
-                    {/* Badges */}
                     <div className="flex items-center gap-2 pt-1">
                       <span className="px-3 py-1 bg-gold-300 text-gray-900 text-xs font-bold rounded-md shadow-sm">
                         {story.category}
@@ -145,11 +136,9 @@ const News = () => {
                         {story.readTime}
                       </span>
                     </div>
-                    {/* Title */}
                     <h4 className="text-xl font-extrabold font-display text-gray-900 leading-snug group-hover:text-gold-700 transition-colors cursor-pointer">
                       <Link to={story.link}>{story.title}</Link>
                     </h4>
-                    {/* Excerpt */}
                     <p className="text-gray-600 text-xs sm:text-sm leading-relaxed font-normal">
                       {story.excerpt}
                     </p>
@@ -160,7 +149,6 @@ const News = () => {
 
           </div>
 
-          {/* RIGHT / SIDEBAR AREA (4 cols) */}
           <div className="lg:col-span-4 pl-0 lg:pl-4 space-y-6">
             <AnimationWrapper animation="slideInRight">
               <h3 className="text-base font-extrabold font-display text-gray-900 uppercase tracking-wider border-b-2 border-gray-900 pb-3 mb-6">

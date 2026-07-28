@@ -2,8 +2,6 @@ import React, { useState } from 'react'
 import PageHeader from '../components/layout/PageHeader'
 import AnimationWrapper from '../components/common/AnimationWrapper'
 
-/** Campus Photo Gallery Page */
-
 const GalleryPage = () => {
   const [selectedImage, setSelectedImage] = useState(null)
   const [activeCategory, setActiveCategory] = useState('All')
@@ -11,31 +9,22 @@ const GalleryPage = () => {
   const categories = ['All', 'Activities', 'Events & Celebrations', 'Sports & Fitness', 'Classroom & STREAM', 'Art & Craft']
 
   const allPhotos = [
-    // Column 1
     { id: 1, title: 'Jungle Safari Fun', category: 'Events & Celebrations', image: '/galleryphotos/photo1.png', aspect: 'aspect-[4/5]', col: 1 },
     { id: 2, title: 'Joyful Playroom', category: 'Activities', image: '/galleryphotos/photo2.png', aspect: 'aspect-[16/9]', col: 1 },
     { id: 3, title: 'Doll House Corner', category: 'Classroom & STREAM', image: '/galleryphotos/photo3.png', aspect: 'aspect-[3/4]', col: 1 },
     { id: 4, title: 'Soft Toys Zone', category: 'Activities', image: '/galleryphotos/photo4.png', aspect: 'aspect-[4/3]', col: 1 },
-
-    // Column 2
     { id: 5, title: 'Creative Workshop', category: 'Art & Craft', image: '/galleryphotos/photo5.png', aspect: 'aspect-[16/9]', col: 2 },
     { id: 6, title: 'Storytelling Hour', category: 'Classroom & STREAM', image: '/galleryphotos/photo6.png', aspect: 'aspect-[3/4]', col: 2 },
     { id: 7, title: 'Outdoor Playfield', category: 'Sports & Fitness', image: '/galleryphotos/photo7.png', aspect: 'aspect-[4/5]', col: 2 },
     { id: 8, title: 'Annual Day Celebration', category: 'Events & Celebrations', image: '/galleryphotos/photo8.png', aspect: 'aspect-[1/1]', col: 2 },
-
-    // Column 3
     { id: 9, title: 'Robotics & Science Fair', category: 'Classroom & STREAM', image: '/galleryphotos/photo9.png', aspect: 'aspect-[4/5]', col: 3 },
     { id: 10, title: 'Music & Performing Arts', category: 'Activities', image: '/galleryphotos/photo10.png', aspect: 'aspect-[16/9]', col: 3 },
     { id: 11, title: 'Sports Meet Sprint', category: 'Sports & Fitness', image: '/galleryphotos/photo11.png', aspect: 'aspect-[3/4]', col: 3 },
     { id: 12, title: 'Interactive Smart Class', category: 'Classroom & STREAM', image: '/galleryphotos/photo12.png', aspect: 'aspect-[4/3]', col: 3 },
-
-    // Column 4
     { id: 13, title: 'Art & Craft Exhibition', category: 'Art & Craft', image: '/galleryphotos/photo13.png', aspect: 'aspect-[16/9]', col: 4 },
     { id: 14, title: 'Physical Development', category: 'Sports & Fitness', image: '/galleryphotos/photo14.png', aspect: 'aspect-[3/4]', col: 4 },
     { id: 15, title: 'Little Explorers Club', category: 'Activities', image: '/galleryphotos/photo15.png', aspect: 'aspect-[4/5]', col: 4 },
     { id: 16, title: 'Independence Day Parade', category: 'Events & Celebrations', image: '/galleryphotos/photo16.png', aspect: 'aspect-[1/1]', col: 4 },
-
-    // Column 5
     { id: 17, title: 'STEM & Lego Building', category: 'Classroom & STREAM', image: '/galleryphotos/photo17.png', aspect: 'aspect-[4/5]', col: 5 },
     { id: 18, title: 'Yoga & Wellness Session', category: 'Sports & Fitness', image: '/galleryphotos/photo18.png', aspect: 'aspect-[16/9]', col: 5 },
     { id: 19, title: 'Festival Celebration', category: 'Events & Celebrations', image: '/galleryphotos/photo19.png', aspect: 'aspect-[3/4]', col: 5 },
@@ -47,7 +36,6 @@ const GalleryPage = () => {
     ? allPhotos
     : allPhotos.filter(p => p.category === activeCategory)
 
-  // Group photos into 5 columns for Masonry layout matching reference structure
   const columns = [
     filteredPhotos.filter((_, idx) => idx % 5 === 0),
     filteredPhotos.filter((_, idx) => idx % 5 === 1),
@@ -66,8 +54,6 @@ const GalleryPage = () => {
 
       <section className="py-12">
         <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
-          
-          {/* Category Filter Pills */}
           <AnimationWrapper>
             <div className="flex flex-wrap justify-center items-center gap-2 sm:gap-3 mb-10">
               {categories.map((cat) => (
@@ -86,7 +72,6 @@ const GalleryPage = () => {
             </div>
           </AnimationWrapper>
 
-          {/* 5-Column Masonry Wall Photo Grid Matching Reference Structure */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4">
             {columns.map((colPhotos, colIdx) => (
               <div key={colIdx} className="space-y-3.5 sm:space-y-4">
@@ -101,10 +86,7 @@ const GalleryPage = () => {
                         alt={photo.title}
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                       />
-                      
-                      {/* Gradient Overlay & Badge */}
                       <div className="absolute inset-0 bg-gradient-to-t from-gray-950/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity" />
-                      
                       <div className="absolute bottom-3 left-3 right-3 text-white">
                         <span className="inline-block px-2 py-0.5 bg-gold-500/90 text-gray-900 rounded-md text-[10px] font-bold uppercase tracking-wider mb-1">
                           {photo.category}
@@ -123,7 +105,6 @@ const GalleryPage = () => {
         </div>
       </section>
 
-      {/* Lightbox Modal Popup Viewer */}
       {selectedImage && (
         <div
           className="fixed inset-0 z-50 bg-gray-950/85 backdrop-blur-md flex items-center justify-center p-4"

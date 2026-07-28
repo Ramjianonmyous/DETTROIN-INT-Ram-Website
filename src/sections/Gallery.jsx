@@ -30,7 +30,6 @@ const Gallery = () => {
     <section className="py-20 bg-gray-50 overflow-hidden">
       <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
         
-        {/* Section Header */}
         <AnimationWrapper>
           <div className="flex flex-col sm:flex-row justify-between items-end mb-12">
             <div>
@@ -47,7 +46,6 @@ const Gallery = () => {
           </div>
         </AnimationWrapper>
 
-        {/* 5-Column Masonry Photo Wall Preview */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4">
           {previewPhotos.map((colPhotos, colIdx) => (
             <div key={colIdx} className="space-y-3.5 sm:space-y-4">
