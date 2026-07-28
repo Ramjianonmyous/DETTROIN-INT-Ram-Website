@@ -2,6 +2,8 @@ import React, { useState } from 'react'
 import PageHeader from '../components/layout/PageHeader'
 import AnimationWrapper from '../components/common/AnimationWrapper'
 
+/** Campus Photo Gallery Page */
+
 const GalleryPage = () => {
   const [selectedImage, setSelectedImage] = useState(null)
   const [activeCategory, setActiveCategory] = useState('All')
