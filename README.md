@@ -1,10 +1,8 @@
 # Excellence International School Website
 
-A modern frontend website for Excellence International School, built using React, Tailwind CSS, and Framer Motion. This project was developed as part of the DETTROIN Internship task to showcase a clean school portal experience with smooth navigation, responsive design, and interactive sections.
+This is a frontend redesign and web application built for Excellence International School using React, Vite, and Tailwind CSS. The main goal of this project was to create a modern, fast, and user-friendly school portal with responsive layouts, smooth animations, and complete section updates.
 
----
-
-## 👤 Developer & Submission Details
+## Submission Details
 
 - **Full Name**: Ram
 - **Intern ID**: DETTROIN-INT-2026
@@ -13,42 +11,49 @@ A modern frontend website for Excellence International School, built using React
 - **Selected Website**: Excellence International School
 - **Live Demo Link**: [https://dettroin-int-ram-website.vercel.app](https://dettroin-int-ram-website.vercel.app)
 
----
+## Tech Stack Used
 
-## 💻 Tech Stack
+- React.js + Vite
+- Tailwind CSS
+- Framer Motion (for smooth animations and transitions)
+- FontAwesome 6 Icons
+- React Router DOM
+- Vercel (for hosting and deployment)
 
-- **Framework**: React.js + Vite
-- **Styling**: Tailwind CSS & Custom CSS
-- **Animations**: Framer Motion
-- **Icons**: FontAwesome 6
-- **Routing**: React Router DOM (v6)
-- **Deployment**: Vercel
+## Key Improvements Made
 
----
+- **Hero Banner Slider**: Built an auto-playing image slideshow at the top of the homepage with smooth right-to-left transitions, previous/next controls, and slide dots.
+- **Animated Statistics**: Added a count-up animation that starts statistics numbers from 0 as soon as they scroll into view.
+- **Value-Based Education Section**: Created a continuous marquee carousel displaying moral value cards with flip animations for extra details.
+- **Why Choose Us Layout**: Updated the section to a 3-column layout with 3 feature cards on the left, 3 on the right, and the school logo showcase card in the middle.
+- **Facilities Showcase**: Built an alternating 2-column facilities section with category tabs to highlight classrooms, sports areas, and labs.
+- **Masonry Photo Gallery & Lightbox**: Added a 5-column photo gallery with category filter buttons and a full-screen image preview modal when clicked.
+- **News & Events Section**: Designed a magazine-style news layout with a main featured story, smaller event cards, and a sidebar for popular notices.
+- **Admission Inquiry Form**: Redesigned the contact section into a clean 2-column form with an Indian country code (`+91 🇮🇳`) input and updated all "Apply Now" buttons across the website to smoothly scroll down to this form.
+- **Deployment Readiness**: Configured `vercel.json` with client-side routing rewrites so all page routes work cleanly on Vercel without 404 errors.
 
-## 🚀 Key Improvements & Features Added
+## Running the Project Locally
 
-- **Hero Banner Slideshow**: Smooth auto-playing image slider with prev/next arrows, dot indicators, and right-to-left slide transitions.
-- **Animated Statistics Counter**: Custom counter that animates numbers starting from 0 (e.g. 100% pass rate, 2,500+ happy students) when scrolled into view.
-- **Value-Based Education Slider**: Interactive continuous marquee featuring flip cards for core moral values.
-- **Why Choose Us Grid**: A 3-column layout displaying 3 feature cards on the left, 3 feature cards on the right, and the school logo showcase in the center.
-- **Facilities Showcase**: Alternating 2-column layout highlighting campus facilities with interactive category tabs.
-- **Photo Gallery with Lightbox**: 5-column masonry photo grid with category filters and full-screen image preview modal.
-- **News & Events Section**: Editorial magazine layout showing top hero news, medium story cards, and popular notices.
-- **Admission Inquiry Form**: Clean contact section with country code selector (`+91 🇮🇳`), connected to all "Apply Now" buttons across the site for smooth scrolling.
-- **Vercel SPA Configuration**: Added `vercel.json` rewrite rule to handle client-side routes cleanly without 404 errors.
+To run this project on your local machine:
 
----
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Ramjianonmyous/DETTROIN-INT-Ram-Website.git
+   ```
 
-## 🛠️ How to Run Locally
+2. Go into the project directory:
+   ```bash
+   cd DETTROIN-INT-Ram-Website
+   ```
 
-```bash
-# Clone repository
-git clone https://github.com/Ramjianonmyous/DETTROIN-INT-Ram-Website.git
+3. Install all dependencies:
+   ```bash
+   npm install
+   ```
 
-# Install dependencies
-npm install
+4. Start the Vite dev server:
+   ```bash
+   npm run dev
+   ```
 
-# Start development server
-npm run dev
-```
+Open `http://localhost:5173` in your browser to view the site.
