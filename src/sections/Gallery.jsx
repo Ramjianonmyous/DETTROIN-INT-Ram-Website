@@ -5,24 +5,24 @@ import AnimationWrapper from '../components/common/AnimationWrapper'
 const Gallery = () => {
   const previewPhotos = [
     [
-      { id: 1, title: 'Jungle Safari Fun', category: 'Events', image: '/galleryphotos/photo1.png', aspect: 'aspect-[4/5]' },
-      { id: 2, title: 'Joyful Playroom', category: 'Activities', image: '/galleryphotos/photo2.png', aspect: 'aspect-[16/9]' },
+      { id: 1, title: 'Jungle Safari Fun', category: 'Events', image: '/images/photo1.png', aspect: 'aspect-[4/5]' },
+      { id: 2, title: 'Joyful Playroom', category: 'Activities', image: '/images/photo2.png', aspect: 'aspect-[16/9]' },
     ],
     [
-      { id: 3, title: 'Doll House Corner', category: 'Classroom', image: '/galleryphotos/photo3.png', aspect: 'aspect-[3/4]' },
-      { id: 4, title: 'Soft Toys Zone', category: 'Activities', image: '/galleryphotos/photo4.png', aspect: 'aspect-[4/3]' },
+      { id: 3, title: 'Doll House Corner', category: 'Classroom', image: '/images/photo3.png', aspect: 'aspect-[3/4]' },
+      { id: 4, title: 'Soft Toys Zone', category: 'Activities', image: '/images/photo4.png', aspect: 'aspect-[4/3]' },
     ],
     [
-      { id: 5, title: 'Creative Workshop', category: 'Art & Craft', image: '/galleryphotos/photo5.png', aspect: 'aspect-[16/9]' },
-      { id: 6, title: 'Storytelling Hour', category: 'Classroom', image: '/galleryphotos/photo6.png', aspect: 'aspect-[3/4]' },
+      { id: 5, title: 'Creative Workshop', category: 'Art & Craft', image: '/images/photo5.png', aspect: 'aspect-[16/9]' },
+      { id: 6, title: 'Storytelling Hour', category: 'Classroom', image: '/images/photo6.png', aspect: 'aspect-[3/4]' },
     ],
     [
-      { id: 7, title: 'Outdoor Playfield', category: 'Sports', image: '/galleryphotos/photo7.png', aspect: 'aspect-[4/5]' },
-      { id: 8, title: 'Annual Celebration', category: 'Events', image: '/galleryphotos/photo8.png', aspect: 'aspect-[1/1]' },
+      { id: 7, title: 'Outdoor Playfield', category: 'Sports', image: '/images/photo7.png', aspect: 'aspect-[4/5]' },
+      { id: 8, title: 'Annual Celebration', category: 'Events', image: '/images/photo8.png', aspect: 'aspect-[1/1]' },
     ],
     [
-      { id: 9, title: 'Robotics & Science', category: 'STREAM', image: '/galleryphotos/photo9.png', aspect: 'aspect-[4/5]' },
-      { id: 10, title: 'Music & Arts', category: 'Activities', image: '/galleryphotos/photo10.png', aspect: 'aspect-[16/9]' },
+      { id: 9, title: 'Robotics & Science', category: 'STREAM', image: '/images/photo9.png', aspect: 'aspect-[4/5]' },
+      { id: 10, title: 'Music & Arts', category: 'Activities', image: '/images/photo10.png', aspect: 'aspect-[16/9]' },
     ]
   ]
 

@@ -40,7 +40,7 @@ const Footer = () => {
           <div>
             <Link to="/" className="flex items-center gap-3 mb-6 group">
               <img 
-                src="/logo.png" 
+                src="/images/logo.png" 
                 alt="Excellence International School Logo" 
                 className="h-16 w-auto object-contain bg-white/95 p-1.5 rounded-xl shadow-md group-hover:scale-105 transition-transform" 
               />

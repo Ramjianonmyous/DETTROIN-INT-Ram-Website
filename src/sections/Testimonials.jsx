@@ -9,21 +9,21 @@ const Testimonials = () => {
       parentOf: 'Parent of: Diya Agarwal, Class 1',
       rating: 5,
       text: 'The school not only focuses on academics but also builds strong values. My child is learning responsibility, honesty, respect, and teamwork while having fun, making friends, and enjoying every moment at school.',
-      avatar: '/testimonials/kavita.png'
+      avatar: '/images/kavita.png'
     },
     {
       name: 'Rakesh Sharma',
       parentOf: 'Parent of: Aarav Sharma, Class 5',
       rating: 5,
       text: 'Excellence International School has been amazing for my child. The teachers are caring, lessons are fun, and my child is growing in confidence, learning new skills, and enjoying school every day.',
-      avatar: '/testimonials/rakesh.png'
+      avatar: '/images/rakesh.png'
     },
     {
       name: 'Anita Singh',
       parentOf: 'Parent of: Aarohi Singh, Class 2',
       rating: 5,
       text: 'Excellence International School makes learning exciting with hands-on activities, group projects, and creative lessons. My child is developing critical thinking, confidence, and problem-solving skills while enjoying school.',
-      avatar: '/testimonials/anita.png'
+      avatar: '/images/anita.png'
     }
   ]
 
@@ -33,21 +33,21 @@ const Testimonials = () => {
       parentOf: 'Parent of: Vivaan Gupta, Class 7',
       rating: 5,
       text: 'My daughter enjoys learning, playing sports, and exploring her creativity here. The school balances academics with fun activities, helping children grow socially, emotionally, and intellectually in a supportive environment.',
-      avatar: '/testimonials/amit.png'
+      avatar: '/images/amit.png'
     },
     {
       name: 'Pooja Mehta',
       parentOf: 'Parent of: Riya Mehta, Class 4',
       rating: 5,
       text: 'Teachers at Excellence International School are patient, kind, and dedicated. They make sure every child understands lessons, encourages questions, and supports students to reach their full potential in a caring environment.',
-      avatar: '/testimonials/pooja.png'
+      avatar: '/images/pooja.png'
     },
     {
       name: 'Sanjay Patel',
       parentOf: 'Parent of: Krish Patel, Class 6',
       rating: 5,
       text: 'The school gives my children a global view of the world. They learn about different cultures, teamwork, and respect while developing skills that prepare them for the future academically and personally.',
-      avatar: '/testimonials/sanjay.png'
+      avatar: '/images/sanjay.png'
     }
   ]
 

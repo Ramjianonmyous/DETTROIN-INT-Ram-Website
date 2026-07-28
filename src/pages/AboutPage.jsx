@@ -233,22 +233,22 @@ const AboutPage = () => {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-4">
                     <div className="h-56 rounded-2xl overflow-hidden shadow-lg border-2 border-white relative group">
-                      <img src="/galleryphotos/photo17.png" alt="STEM Lego Room" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <img src="/images/photo17.png" alt="STEM Lego Room" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                       <div className="absolute bottom-2 left-2 bg-gray-900/80 backdrop-blur-md px-2.5 py-1 rounded-lg text-[10px] font-bold text-white">STEM & Lego Lab</div>
                     </div>
                     <div className="h-44 rounded-2xl overflow-hidden shadow-lg border-2 border-white relative group">
-                      <img src="/galleryphotos/photo9.png" alt="Science Lab" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <img src="/images/photo9.png" alt="Science Lab" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                       <div className="absolute bottom-2 left-2 bg-gray-900/80 backdrop-blur-md px-2.5 py-1 rounded-lg text-[10px] font-bold text-white">Robotics & Science Fair</div>
                     </div>
                   </div>
 
                   <div className="space-y-4 pt-6">
                     <div className="h-44 rounded-2xl overflow-hidden shadow-lg border-2 border-white relative group">
-                      <img src="/galleryphotos/photo12.png" alt="Smart Classrooms" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <img src="/images/photo12.png" alt="Smart Classrooms" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                       <div className="absolute bottom-2 left-2 bg-gray-900/80 backdrop-blur-md px-2.5 py-1 rounded-lg text-[10px] font-bold text-white">Interactive Smart Class</div>
                     </div>
                     <div className="h-56 rounded-2xl overflow-hidden shadow-lg border-2 border-white relative group">
-                      <img src="/galleryphotos/photo1.png" alt="Playground Activity" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <img src="/images/photo1.png" alt="Playground Activity" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                       <div className="absolute bottom-2 left-2 bg-gray-900/80 backdrop-blur-md px-2.5 py-1 rounded-lg text-[10px] font-bold text-white">Campus Events & Sports</div>
                     </div>
                   </div>
