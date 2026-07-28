@@ -1,59 +1,93 @@
-# Excellence International School Website
+## Project Tech Stack
 
-This is a frontend redesign and web application built for Excellence International School using React, Vite, and Tailwind CSS. The main goal of this project was to create a modern, fast, and user-friendly school portal with responsive layouts, smooth animations, and complete section updates.
 
-## Submission Details
 
-- **Full Name**: Ram
-- **Intern ID**: DETTROIN-INT-2026
-- **Email Address**: ramjianonmyous@gmail.com
-- **GitHub Username**: [Ramjianonmyous](https://github.com/Ramjianonmyous)
-- **Selected Website**: Excellence International School
-- **Live Demo Link**: [https://dettroin-int-ram-website.vercel.app](https://dettroin-int-ram-website.vercel.app)
+- React + Vite
 
-## Tech Stack Used
-
-- React.js + Vite
 - Tailwind CSS
-- Framer Motion (for smooth animations and transitions)
+
+- Framer Motion
+
 - FontAwesome 6 Icons
+
 - React Router DOM
-- Vercel (for hosting and deployment)
 
-## Key Improvements Made
+- Vercel Hosting
 
-- **Hero Banner Slider**: Built an auto-playing image slideshow at the top of the homepage with smooth right-to-left transitions, previous/next controls, and slide dots.
-- **Animated Statistics**: Added a count-up animation that starts statistics numbers from 0 as soon as they scroll into view.
-- **Value-Based Education Section**: Created a continuous marquee carousel displaying moral value cards with flip animations for extra details.
-- **Why Choose Us Layout**: Updated the section to a 3-column layout with 3 feature cards on the left, 3 on the right, and the school logo showcase card in the middle.
-- **Facilities Showcase**: Built an alternating 2-column facilities section with category tabs to highlight classrooms, sports areas, and labs.
-- **Masonry Photo Gallery & Lightbox**: Added a 5-column photo gallery with category filter buttons and a full-screen image preview modal when clicked.
-- **News & Events Section**: Designed a magazine-style news layout with a main featured story, smaller event cards, and a sidebar for popular notices.
-- **Admission Inquiry Form**: Redesigned the contact section into a clean 2-column form with an Indian country code (`+91 🇮🇳`) input and updated all "Apply Now" buttons across the website to smoothly scroll down to this form.
-- **Deployment Readiness**: Configured `vercel.json` with client-side routing rewrites so all page routes work cleanly on Vercel without 404 errors.
 
-## Running the Project Locally
 
-To run this project on your local machine:
+## Changes / Improvements I've Made
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Ramjianonmyous/DETTROIN-INT-Ram-Website.git
-   ```
+I've made numerous changes and improvements to create a modern school website with React. Here are the key components I've implemented:
 
-2. Go into the project directory:
-   ```bash
-   cd DETTROIN-INT-Ram-Website
-   ```
+### Hero Banner Slider
 
-3. Install all dependencies:
-   ```bash
-   npm install
-   ```
 
-4. Start the Vite dev server:
-   ```bash
-   npm run dev
-   ```
 
-Open `http://localhost:5173` in your browser to view the site.
+Created a self-hosting image slider with right-to-left animation and prev/next/dots indicators on top of the homepage. It has nice motion transitions on slide changes.
+
+### Animated Statistics
+
+Added a cool statistic counter that gets animated as soon as the component appears on screen.
+
+### Value Based Education Carousel
+
+Implemented a continuously scrolling marquee carousel of value cards with flip animation on details.
+
+### Why Choose Us Improved Layout
+
+Rewrote why choose us section to use a 3 column layout with 3 cards each on left and right with school logo card in center.
+
+### Facilities Showroom
+
+Created a 2 column facilities layout with category tabs to showcase classrooms, sports, labs and more.
+
+### Masonry Photo Gallery Lightbox
+
+Added a 5 column masonry photo gallery with category filters and lightbox image viewer that opens on click.
+
+### News & Events Magazine Layout
+
+Created a magazine style news layout with large article card, smaller news cards and event notices in a sidebar.
+
+### Admission Inquiry Card
+
+Rewrote the contact section as an elegant 2 column form with +91 🇮🇳 country code and updated all apply now buttons to scroll to this form instead.
+
+### Vercel Hosting Support
+
+Configured vercel.json to setup client side routing so all links work properly on [vercel.com](https://vercel.com)
+
+
+
+## How to run this project locally
+
+To install this project on your local machine, follow these steps:
+
+
+
+```bash
+
+# Clone the repo
+
+git clone https://github.com/Ramjianonmyous/DETTROIN-INT-Ram-Website.git
+
+# Move to project folder
+
+
+
+cd DETTROIN-INT-Ram-Website
+
+
+
+# Install project dependencies
+
+npm install
+
+
+
+# Start dev server
+
+npm run dev
+
+```
