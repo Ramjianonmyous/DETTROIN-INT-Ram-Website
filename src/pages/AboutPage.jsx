@@ -12,17 +12,14 @@ const AboutPage = () => {
   return (
     <div className="pt-20 bg-gray-50/50">
       
-      {/* Light Golden Page Header */}
       <PageHeader
         title="About Excellence International School"
         subtitle="Nurturing young minds in Aligarh through academic excellence, moral values, modern education, and holistic development."
         badge="Our Legacy & Vision"
       />
 
-      {/* Main Overview & Founder Heritage */}
       <About />
 
-      {/* OUR VISION & OUR MISSION */}
       <section className="py-16 bg-white border-y border-gray-100">
         <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
           
@@ -39,7 +36,6 @@ const AboutPage = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
             
-            {/* OUR VISION */}
             <AnimationWrapper delay={0.1}>
               <div className={`${cardLightGoldBg} p-8 sm:p-10 rounded-3xl h-full flex flex-col justify-between`}>
                 <div>
@@ -85,7 +81,6 @@ const AboutPage = () => {
               </div>
             </AnimationWrapper>
 
-            {/* OUR MISSION */}
             <AnimationWrapper delay={0.2}>
               <div className={`${cardLightGoldBg} p-8 sm:p-10 rounded-3xl h-full flex flex-col justify-between`}>
                 <div>
@@ -135,12 +130,10 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* ACADEMIC EXCELLENCE & HOLISTIC DEVELOPMENT */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
             
-            {/* Academic Excellence Card */}
             <AnimationWrapper delay={0.1}>
               <div className={`${cardLightGoldBg} p-8 sm:p-10 rounded-3xl h-full flex flex-col justify-between`}>
                 <div>
@@ -178,7 +171,6 @@ const AboutPage = () => {
               </div>
             </AnimationWrapper>
 
-            {/* Holistic Development Card */}
             <AnimationWrapper delay={0.2}>
               <div className={`${cardLightGoldBg} p-8 sm:p-10 rounded-3xl h-full flex flex-col justify-between`}>
                 <div>
@@ -220,7 +212,6 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* MODERN INFRASTRUCTURE & FACULTY SHOWCASE WITH REAL SCHOOL PHOTOS */}
       <section className="py-20 bg-white border-t border-amber-100">
         <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
           
@@ -237,7 +228,6 @@ const AboutPage = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
-            {/* Campus Photo Collage Showcase */}
             <div className="lg:col-span-6">
               <AnimationWrapper delay={0.1}>
                 <div className="grid grid-cols-2 gap-4">
@@ -266,7 +256,6 @@ const AboutPage = () => {
               </AnimationWrapper>
             </div>
 
-            {/* Infrastructure & Faculty Details */}
             <div className="lg:col-span-6 space-y-6">
               
               <AnimationWrapper delay={0.2}>
@@ -311,13 +300,10 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* VALUE-BASED EDUCATION 3D FLIP CAROUSEL */}
       <Values />
 
-      {/* KEY STATISTICS */}
       <Statistics />
 
-      {/* OUR COMMITMENT & JOIN EIS CALL TO ACTION */}
       <section className="py-20 bg-gradient-to-br from-amber-100/90 via-gold-100/60 to-amber-50/40 text-gray-900 border-t border-gold-200/80 relative overflow-hidden">
         <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6 text-center relative z-10">
           

@@ -35,10 +35,8 @@ const Footer = () => {
     <footer className="bg-gray-900 text-gray-300 pt-20 pb-8">
       <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
         
-        {/* Main Footer Content */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           
-          {/* Column 1: Brand Info */}
           <div>
             <Link to="/" className="flex items-center gap-3 mb-6 group">
               <img 
@@ -72,7 +70,6 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Column 2: Quick Links */}
           <div>
             <h4 className="text-white font-bold text-lg mb-6 font-display">Quick Links</h4>
             <ul className="space-y-3">
@@ -90,7 +87,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Column 3: Programs */}
           <div>
             <h4 className="text-white font-bold text-lg mb-6 font-display">Our Programs</h4>
             <ul className="space-y-3">
@@ -108,7 +104,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Column 4: Contact Info */}
           <div>
             <h4 className="text-white font-bold text-lg mb-6 font-display">Contact Info</h4>
             <ul className="space-y-4">
@@ -133,7 +128,6 @@ const Footer = () => {
 
         </div>
 
-        {/* Bottom Bar */}
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
           <p className="text-sm text-gray-400 font-medium">
             © Copyright {currentYear} Excellence International School | All Rights Reserved | Designed By <a href="https://portfolio-2-0-kohl-five.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-gold-400 hover:text-gold-300 font-semibold underline underline-offset-4 decoration-gold-400/50">Ram Kaithwas</a>

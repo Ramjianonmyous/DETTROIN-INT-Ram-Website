@@ -13,14 +13,13 @@ const CounterNumber = ({ targetValue }) => {
     if (!isInView) return
 
     const end = numericTarget
-    const duration = 2200 // 2.2 seconds smooth count up
+    const duration = 2200
     const startTime = performance.now()
 
     const updateCounter = (currentTime) => {
       const elapsedTime = currentTime - startTime
       const progress = Math.min(elapsedTime / duration, 1)
       
-      // Cubic ease-out curve
       const easeProgress = 1 - Math.pow(1 - progress, 3)
       const currentCount = Math.floor(easeProgress * end)
 
@@ -56,18 +55,14 @@ const Statistics = () => {
           {stats.map((stat, idx) => (
             <AnimationWrapper key={idx} delay={idx * 0.1}>
               <div className="flex flex-col items-center justify-center">
-                
-                {/* Large Stat Number starting from 0 */}
                 <div className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-slate-900 tracking-tight font-display leading-none flex items-baseline justify-center">
                   <CounterNumber targetValue={stat.value} />
                   <span className="text-gold-500 font-bold ml-1">{stat.suffix}</span>
                 </div>
 
-                {/* Stat Label */}
                 <p className="text-gray-500 text-sm sm:text-base font-semibold leading-relaxed mt-3 max-w-[200px]">
                   {stat.label}
                 </p>
-
               </div>
             </AnimationWrapper>
           ))}

@@ -8,7 +8,6 @@ const About = () => {
       <div className="max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
-          {/* Images */}
           <div className="lg:col-span-6 grid grid-cols-2 gap-4">
             <AnimationWrapper animation="slideInLeft">
               <img
@@ -26,7 +25,6 @@ const About = () => {
             </AnimationWrapper>
           </div>
 
-          {/* Text Content */}
           <div className="lg:col-span-6 space-y-6">
             <AnimationWrapper animation="fadeInUp">
               <span className="inline-block px-4 py-2 bg-gold-100 text-gold-700 rounded-full text-sm font-semibold">

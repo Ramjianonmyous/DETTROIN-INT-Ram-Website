@@ -3,7 +3,6 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 
-// Pages
 import HomePage from './pages/HomePage'
 import AboutPage from './pages/AboutPage'
 import AcademicsPage from './pages/AcademicsPage'
@@ -13,7 +12,6 @@ import NewsPage from './pages/NewsPage'
 import ContactPage from './pages/ContactPage'
 import NotFound from './pages/NotFound'
 
-// Scroll To Top or Target Hash Element on Route Change
 function ScrollToTop() {
   const { pathname, hash } = useLocation()
 
@@ -39,11 +37,8 @@ function App() {
     <Router>
       <ScrollToTop />
       <div className="min-h-screen flex flex-col bg-white text-gray-900 font-sans selection:bg-gold-500 selection:text-gray-900">
-        
-        {/* Navigation Bar */}
         <Navbar />
 
-        {/* Page Content Routes */}
         <div className="flex-grow">
           <Routes>
             <Route path="/" element={<HomePage />} />
@@ -57,10 +52,8 @@ function App() {
           </Routes>
         </div>
 
-        {/* Footer */}
         <Footer />
 
-        {/* Floating Call Button (Bottom Left) */}
         <a 
           href="tel:+911234567890" 
           className="fixed bottom-6 left-6 z-50 w-14 h-14 bg-[#007AFF] text-white hover:bg-[#0062cc] rounded-full flex items-center justify-center shadow-lg shadow-blue-500/40 transition-all duration-300 hover:scale-110 hover:-rotate-12"
@@ -69,7 +62,6 @@ function App() {
           <i className="fas fa-phone-alt text-2xl"></i>
         </a>
 
-        {/* Floating Official WhatsApp Button (Bottom Right) */}
         <a 
           href="https://wa.me/911234567890?text=Hi,%20I%20want%20to%20know%20about%20admissions" 
           target="_blank" 
@@ -80,14 +72,12 @@ function App() {
           <i className="fab fa-whatsapp text-3xl"></i>
         </a>
 
-        {/* Back to Top Button */}
         <BackToTopButton />
       </div>
     </Router>
   )
 }
 
-// Back to Top Component
 function BackToTopButton() {
   const [isVisible, setIsVisible] = React.useState(false)
 

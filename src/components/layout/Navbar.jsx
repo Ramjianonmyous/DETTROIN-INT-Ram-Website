@@ -38,7 +38,6 @@ const Navbar = () => {
         <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
           <div className="flex justify-between items-center h-20">
             
-            {/* Logo */}
             <Link to="/" className="flex items-center gap-3 group">
               <img 
                 src="/logo.png" 
@@ -52,7 +51,6 @@ const Navbar = () => {
               </div>
             </Link>
 
-            {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center gap-1">
               {navLinks.map((link) => (
                 <Link
@@ -68,7 +66,6 @@ const Navbar = () => {
                 </Link>
               ))}
               
-              {/* CTA Buttons */}
               <div className="ml-4 flex items-center gap-3">
                 <Link
                   to="/contact#contact"
@@ -93,7 +90,6 @@ const Navbar = () => {
               </div>
             </nav>
 
-            {/* Mobile Hamburger */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="lg:hidden p-2 text-gray-800 hover:text-gold-600 focus:outline-none"
@@ -105,7 +101,6 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Mobile Menu Drawer */}
         {isMobileMenuOpen && (
           <div className="lg:hidden bg-white border-b border-gray-200 px-6 pt-4 pb-6 space-y-3 shadow-xl">
             {navLinks.map((link) => (

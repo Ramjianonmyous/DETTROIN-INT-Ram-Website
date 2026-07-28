@@ -11,12 +11,10 @@ const NotFound = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          {/* 404 Number */}
           <h1 className="text-[150px] md:text-[200px] font-bold font-display gradient-text leading-none mb-4">
             404
           </h1>
           
-          {/* Error Message */}
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
             Oops! Page Not Found
           </h2>
@@ -25,7 +23,6 @@ const NotFound = () => {
             The page you're looking for doesn't exist or has been moved. Let's get you back on track!
           </p>
           
-          {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/"
@@ -43,7 +40,6 @@ const NotFound = () => {
             </Link>
           </div>
 
-          {/* Decorative Element */}
           <div className="mt-12">
             <img 
               src="https://illustrations.popsy.co/amber/not-found.svg" 

@@ -64,7 +64,6 @@ const Values = () => {
     }
   ]
 
-  // Loop 4 times for continuous marquee
   const marqueeValues = [...moralValues, ...moralValues, ...moralValues, ...moralValues]
 
   const handleCardClick = (id) => {
@@ -73,7 +72,6 @@ const Values = () => {
     setFlippedId(id)
     setIsPaused(true)
 
-    // After 3.5 seconds, flip back and resume rotating
     timerRef.current = setTimeout(() => {
       setFlippedId(null)
       setIsPaused(false)
@@ -88,13 +86,9 @@ const Values = () => {
 
   return (
     <section className="py-20 bg-amber-50/40 relative overflow-hidden" id="values">
-      
-      {/* Background Soft Glow */}
       <div className="absolute top-10 right-10 w-96 h-96 bg-gold-200/30 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6 relative z-10">
-        
-        {/* Section Header */}
         <AnimationWrapper>
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="inline-block px-4 py-1.5 bg-gold-100 text-gold-800 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
@@ -109,7 +103,6 @@ const Values = () => {
           </div>
         </AnimationWrapper>
 
-        {/* Marquee Container scrolling Left to Right */}
         <div className="relative w-full overflow-hidden py-4">
           <motion.div
             className="flex gap-6 w-max"
@@ -137,16 +130,12 @@ const Values = () => {
                       isFlipped ? '[transform:rotateY(180deg)]' : ''
                     }`}
                   >
-                    
-                    {/* FRONT SIDE */}
                     <div className="absolute inset-0 h-full w-full rounded-3xl bg-white border border-gold-200/80 p-6 flex flex-col justify-between [backface-visibility:hidden]">
                       <div>
-                        {/* Perfect Square Icon Badge */}
                         <div className={`w-12 h-12 shrink-0 aspect-square rounded-2xl bg-gradient-to-br ${val.bgGradient} text-gray-900 font-bold flex items-center justify-center text-xl mb-4 shadow-md shadow-gold-500/20 group-hover:scale-110 transition-transform`}>
                           <i className={`fas ${val.icon} ${val.id === 3 || val.id === 5 || val.id === 6 ? 'text-white' : 'text-gray-900'}`}></i>
                         </div>
 
-                        {/* Title & Short Tagline */}
                         <h3 className="text-xl font-bold font-display text-gray-900 mb-2 group-hover:text-gold-700 transition-colors">
                           {val.title}
                         </h3>
@@ -155,7 +144,6 @@ const Values = () => {
                         </p>
                       </div>
 
-                      {/* Footer Text: Click to open */}
                       <div className="pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-gold-700 group-hover:text-gold-800">
                         <span>Click to open</span>
                         <div className="flex items-center gap-1">
@@ -164,7 +152,6 @@ const Values = () => {
                       </div>
                     </div>
 
-                    {/* BACK SIDE (Light Golden White Theme) */}
                     <div className="absolute inset-0 h-full w-full rounded-3xl bg-gradient-to-br from-amber-50 via-gold-50/90 to-white text-gray-900 p-6 flex flex-col justify-between [transform:rotateY(180deg)] [backface-visibility:hidden] border-2 border-gold-400 shadow-2xl">
                       <div>
                         <div className="flex items-center justify-between mb-3">
@@ -188,7 +175,6 @@ const Values = () => {
                         </blockquote>
                       </div>
 
-                      {/* Footer Text: Resuming in 3s... */}
                       <div className="pt-2 border-t border-gold-200 flex items-center justify-between text-[11px] font-bold text-gold-800">
                         <span>Resuming in 3s...</span>
                         <i className="fas fa-history text-[10px] animate-spin"></i>

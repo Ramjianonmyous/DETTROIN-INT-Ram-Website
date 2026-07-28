@@ -3,7 +3,6 @@ import React from 'react'
 const PageHeader = ({ title, subtitle, badge }) => {
   return (
     <div className="bg-gradient-to-b from-amber-100/90 via-gold-100/60 to-amber-50/30 text-gray-900 pt-32 pb-16 border-b border-gold-200/80 relative overflow-hidden">
-      {/* Background Soft Gold Ambient Glows */}
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-gold-300/30 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-1/4 w-80 h-80 bg-amber-200/40 rounded-full blur-3xl pointer-events-none" />
 

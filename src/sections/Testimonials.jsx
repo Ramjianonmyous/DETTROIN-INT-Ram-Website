@@ -85,7 +85,6 @@ const Testimonials = () => {
     <section className="py-20 bg-white overflow-hidden" id="testimonials">
       <div className="max-w-[1800px] mx-auto px-2 sm:px-4 lg:px-6">
         
-        {/* Section Header */}
         <AnimationWrapper>
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display text-gray-900 mb-4">
@@ -94,7 +93,6 @@ const Testimonials = () => {
           </div>
         </AnimationWrapper>
 
-        {/* Row 1: Top 3 Rotate Left to Right */}
         <div className="relative w-full overflow-hidden mb-8 py-2">
           <motion.div
             className="flex gap-6 w-max"
@@ -111,7 +109,6 @@ const Testimonials = () => {
           </motion.div>
         </div>
 
-        {/* Row 2: Bottom 3 Rotate Right to Left */}
         <div className="relative w-full overflow-hidden py-2">
           <motion.div
             className="flex gap-6 w-max"

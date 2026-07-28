@@ -19,13 +19,11 @@ const Modal = ({ isOpen, onClose, title, children }) => {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-      {/* Overlay */}
       <div 
         className="fixed inset-0 bg-black/60 backdrop-blur-sm animate-fadeIn" 
         onClick={onClose} 
       />
 
-      {/* Dialog box */}
       <div className="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl z-10 overflow-hidden border border-gray-100 animate-scaleUp">
         <div className="flex items-center justify-between p-6 border-b border-gray-100">
           <h3 className="text-xl font-bold font-display text-gray-900">{title}</h3>
